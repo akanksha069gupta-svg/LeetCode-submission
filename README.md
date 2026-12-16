@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
