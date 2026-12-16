@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -22,4 +23,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
