@@ -17,6 +17,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
+## String
+|  |
+| ------- |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 <!---LeetCode Topics End-->
