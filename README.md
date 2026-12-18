@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
+| [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
@@ -53,4 +54,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Simulation
+|  |
+| ------- |
+| [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 <!---LeetCode Topics End-->
