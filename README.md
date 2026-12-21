@@ -10,6 +10,7 @@
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -69,4 +70,12 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
