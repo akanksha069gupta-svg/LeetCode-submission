@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
+| [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
@@ -35,6 +36,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Dynamic Programming
 |  |
@@ -68,6 +70,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 ## String
 |  |
@@ -81,6 +84,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
@@ -98,4 +102,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
