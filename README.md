@@ -8,6 +8,7 @@
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
+| [1732-find-the-highest-altitude](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1732-find-the-highest-altitude) |
 | [1773-count-items-matching-a-rule](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1773-count-items-matching-a-rule) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
@@ -56,6 +57,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1732-find-the-highest-altitude](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1732-find-the-highest-altitude) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Li Chao Tree
 |  |
