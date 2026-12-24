@@ -52,6 +52,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0319-bulb-switcher) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -106,4 +107,8 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
