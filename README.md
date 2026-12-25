@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
 | [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
@@ -56,6 +57,7 @@
 | ------- |
 | [0319-bulb-switcher](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -75,6 +77,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 ## String
 |  |
