@@ -28,10 +28,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -53,6 +55,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -106,6 +109,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
 ## Brainteaser
 |  |
