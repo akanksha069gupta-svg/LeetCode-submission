@@ -63,6 +63,7 @@
 | [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
+| [3894-traffic-signal-color](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1389-create-target-array-in-the-given-order) |
 | [3842-toggle-light-bulbs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -93,6 +95,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
