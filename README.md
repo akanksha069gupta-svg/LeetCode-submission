@@ -17,6 +17,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -52,6 +53,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Enumeration
 |  |
@@ -125,8 +127,21 @@
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0832-flipping-an-image) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
