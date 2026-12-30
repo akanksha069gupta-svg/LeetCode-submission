@@ -15,6 +15,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1773-count-items-matching-a-rule) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -28,6 +29,7 @@
 | [0001-two-sum](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/0001-two-sum) |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3842-toggle-light-bulbs) |
@@ -71,6 +73,7 @@
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
@@ -96,6 +99,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akanksha069gupta-svg/LeetCode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
